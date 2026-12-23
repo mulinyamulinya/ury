@@ -22,7 +22,8 @@
   },
   "resolutions": {
     "vite": "^6.2.0",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.11",
+    "@testing-library/jest-dom": "6.9.1"
   },
   "devDependencies": {
     "@types/qz-tray": "^2.2.2"
